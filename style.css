@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+    text-align: center;
+}
+
+/* container */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding-top: 20px;
+}
+
+/* LOGO */
+.logo {
+    width: 260px;        /* تعديل الحجم */
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;  /* زوايا ناعمة */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15); /* ظل جميل */
+}
+
+/* Main title */
+h1 {
+    font-size: 32px;
+    margin-top: 10px;
+    color: #001b44;
+}
+
+/* Sub title */
+.subtitle {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+/* Section titles */
+section h2 {
+    font-size: 24px;
+    margin-top: 20px;
+    color: #001b44;
+}
+
+/* Paragraph text */
+p, li {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Contact links */
+a {
+    color: #001b44;
+    font-weight: bold;
+}
